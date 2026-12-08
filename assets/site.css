@@ -88,6 +88,8 @@ h1 { grid-area: name; margin-block: 0 .28rem; font-size: clamp(2.8rem, 4.55vw, 4
 .feature h3 a:hover { text-decoration-color: white; }
 .feature p:not(.topic, .collaborators) { line-height: 1.43; }
 .collaborators { margin-top: .55rem; font-size: .88rem; color: #cbded8; }
+.collaborators a { color: inherit; text-decoration-color: #9ab9ae; }
+.collaborators a:hover { color: white; text-decoration-color: currentColor; }
 .directory { display: grid; grid-template-columns: 1.12fr 1fr; gap: clamp(2rem, 7vw, 6.5rem); align-items: start; padding-block: clamp(1rem, 1.8vw, 1.45rem); }
 .panel-heading { margin-bottom: .55rem; }
 .panel-heading h2 { font-size: clamp(1.8rem, 2.4vw, 2.25rem); }
