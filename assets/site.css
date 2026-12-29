@@ -58,6 +58,28 @@ h1 { grid-area: name; margin-block: 0 .28rem; font-size: clamp(2.8rem, 4.55vw, 4
 .position { color: var(--muted); font-size: .96rem; }
 .position span { padding-inline: .2em; }
 .standfirst { max-width: 66ch; margin-top: .65rem; font-size: clamp(1.07rem, 1.35vw, 1.18rem); line-height: 1.52; }
+.research-areas {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1em;
+  max-width: 32em;
+  margin-top: .2rem;
+  overflow: hidden;
+}
+.research-areas li { position: relative; }
+/* Separators outside the start of each wrapped line stay hidden. */
+.research-areas li::before {
+  content: "";
+  position: absolute;
+  right: calc(100% + .38em);
+  top: .67em;
+  width: .24em;
+  height: .24em;
+  border-radius: 50%;
+  background: currentColor;
+}
+@media (min-width: 66rem) { .research-areas { max-width: none; } }
+@media (max-width: 27rem) { .position.research-areas { font-size: clamp(.77rem, 3.74vw, .95rem); } }
 .profile-actions { margin-top: .75rem; gap: .4rem 1.5rem; flex-wrap: wrap; }
 .button, .inline-link { display: inline-flex; align-items: baseline; gap: .4em; font-weight: 650; }
 .button { align-items: center; min-height: 2.7rem; padding: .5rem .95rem; background: var(--deep); color: var(--white); text-decoration: none; border: 1px solid var(--deep); }
